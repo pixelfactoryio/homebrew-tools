@@ -1,27 +1,26 @@
 class Theway < Formula
   desc "Claude Code plugin for workflows of prompts"
   homepage "https://github.com/pixelfactoryio/theway"
-  version "0.28.1"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/pixelfactoryio/theway/releases/download/v0.28.1/theway-aarch64-apple-darwin.tar.gz"
-    sha256 "207c71774774ff1607662cadc90bc411995ce61eec97b7ae073dbde131b56095"
+    url "https://github.com/pixelfactoryio/theway/releases/download/v0.28.2/theway-aarch64-apple-darwin.tar.gz"
+    sha256 "1df49d95d637fedd0d392020fffdf7b7b47eeb25c79e8eb0ed810ec87b233886"
   end
 
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/pixelfactoryio/theway/releases/download/v0.28.1/theway-x86_64-apple-darwin.tar.gz"
-    sha256 "736ab4b59912443256ba784c8a1c0ae8ca83ff0eccde357ad8fb7b71274e475d"
+    url "https://github.com/pixelfactoryio/theway/releases/download/v0.28.2/theway-x86_64-apple-darwin.tar.gz"
+    sha256 "5546b6f101b67c7e1aaed7af006a101e2492d59ea463a20678f170deb0c21c2b"
   end
 
   if OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/pixelfactoryio/theway/releases/download/v0.28.1/theway-aarch64-unknown-linux-musl.tar.gz"
-    sha256 "c41289497530face4dc8ca1ecc6ae9edbca99fc0fd1e9a3cc269704e8976175d"
+    url "https://github.com/pixelfactoryio/theway/releases/download/v0.28.2/theway-aarch64-unknown-linux-musl.tar.gz"
+    sha256 "615523bfd775a428cd901f7c75833793cb846fedbffd0036993e2bd91d7cb2ec"
   end
 
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/pixelfactoryio/theway/releases/download/v0.28.1/theway-x86_64-unknown-linux-musl.tar.gz"
-    sha256 "14137ec0a2342c0e71a3baa22aeb2be6d350c6e7cde90609a86ac1ab88fd3b2a"
+    url "https://github.com/pixelfactoryio/theway/releases/download/v0.28.2/theway-x86_64-unknown-linux-musl.tar.gz"
+    sha256 "76d5ff623f07a7ad9c904b73bf960f214032a14c598a3f61778a66905df516a7"
   end
 
   def install
