@@ -4,23 +4,23 @@ class Theway < Formula
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/pixelfactoryio/theway/releases/download/v0.31.0/theway-aarch64-apple-darwin.tar.gz"
-    sha256 "b1534320cc43b4b1b1a1024aeb2b6ec41ba362bb808024df3aa30d15cc41d9c1"
+    url "https://github.com/pixelfactoryio/theway/releases/download/v0.32.0/theway-aarch64-apple-darwin.tar.gz"
+    sha256 "557cf68039c8b43550e247cfa919fe3fe56d69d4dfbd610268a23d33ecdad6d9"
   end
 
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/pixelfactoryio/theway/releases/download/v0.31.0/theway-x86_64-apple-darwin.tar.gz"
-    sha256 "f7790276a31fd454805b74ba5fff41693a82ca86a67768aaab7a425330dfefec"
+    url "https://github.com/pixelfactoryio/theway/releases/download/v0.32.0/theway-x86_64-apple-darwin.tar.gz"
+    sha256 "4ebdaf1707e0e1db865daded55de52689df36513c5a688b8dca6995666c9d640"
   end
 
   if OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/pixelfactoryio/theway/releases/download/v0.31.0/theway-aarch64-unknown-linux-musl.tar.gz"
-    sha256 "dedd1bb18b9b79e15d7e761cf9597bc92c06ad25f40d2e814e1f52316afba1e0"
+    url "https://github.com/pixelfactoryio/theway/releases/download/v0.32.0/theway-aarch64-unknown-linux-musl.tar.gz"
+    sha256 "34bf863277b282fd3ad6b279bfdf74c7c4e029246b824563d13d7f9908599a21"
   end
 
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/pixelfactoryio/theway/releases/download/v0.31.0/theway-x86_64-unknown-linux-musl.tar.gz"
-    sha256 "63f91c3eba7c5510adff12c4a9bf95ccd71ca7c0ee4e814c8a8dd68d745075a1"
+    url "https://github.com/pixelfactoryio/theway/releases/download/v0.32.0/theway-x86_64-unknown-linux-musl.tar.gz"
+    sha256 "7363b76ffa3a8819bd459d83185a906ad679cb8a8fd4909bc78bc3870b86f28a"
   end
 
   def install
